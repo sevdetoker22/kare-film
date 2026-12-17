@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+*.log
+
+# Yerel araç bilgileri ve özel anahtarlar
+.vercel/
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
